@@ -12,7 +12,7 @@ ENTRY = (
     "per 40g milk keeps it bold as the ice melts."
 )
 
-MAX_CHARS = 500
+MAX_CHARS = 500  # sealed gate: UTF-8 text of 1 to 500 characters
 
 
 def main() -> int:
