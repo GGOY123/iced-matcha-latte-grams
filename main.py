@@ -5,11 +5,11 @@ import os
 import sys
 
 ENTRY = (
-    "Sift 4g ceremonial matcha. Whisk in 15g of 50g 75°C water to a paste, "
-    "add the rest, and whisk in a W 20 seconds until foamy. Fill a glass "
-    "with 120g ice, add 160g cold milk and 10g simple syrup, then pour the "
-    "matcha slowly over the ice to layer; stir to drink. Tip: 1g matcha "
-    "per 40g milk keeps it bold as the ice melts."
+    "Sift 3g ceremonial matcha into a bowl. Add 60g water at 75°C and "
+    "whisk in a W for 20 seconds until frothy. Fill a glass with 120g ice, "
+    "pour in 180g cold milk, stir in 10g simple syrup, then pour the "
+    "matcha slowly over the ice so it layers. Tip: 75°C water, never "
+    "boiling, keeps it sweet, not bitter."
 )
 
 MAX_CHARS = 500  # sealed gate: UTF-8 text of 1 to 500 characters

@@ -4,18 +4,14 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/GGOY123/iced-matcha-latte-grams/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
 [![reward](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/GGOY123/iced-matcha-latte-grams/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
 
-Sift 4g ceremonial matcha. Whisk in 15g of 50g 75°C water to a paste,
-add the rest, and whisk in a W 20 seconds until foamy. Fill a glass
-with 120g ice, add 160g cold milk and 10g simple syrup, then pour the
-matcha slowly over the ice to layer; stir to drink. Tip: 1g matcha
-per 40g milk keeps it bold as the ice melts.
+Sift 3g ceremonial matcha into a bowl. Add 60g water at 75°C and whisk in a W for 20 seconds until frothy. Fill a glass with 120g ice, pour in 180g cold milk, stir in 10g simple syrup, then pour the matcha slowly over the ice so it layers. Tip: 75°C water, never boiling, keeps it sweet, not bitter.
 
 This program writes that recipe to `/output/entry.txt`
 for pairwise judging.
 
 ## Output
 
-The program writes a single text of 319 characters (320 bytes).
+The program writes a single text of 299 characters (301 bytes).
 Before writing, it checks the text is non-empty and at most 500
 characters, and refuses to write otherwise, so the entry can
 never leave the format.
